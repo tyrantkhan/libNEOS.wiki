@@ -37,6 +37,10 @@ At this moment we are targeting C11 or ISO/IEC 9899:2011. Which means that we ar
 
 While we are targeting C, please ensure compatibility with C++, where possible. It may come in handy in the future.
 
+# Compatibility with C++
+
+Where possible attempt to remain compatible with C++ constructs, so that this library can be linked against C++ projects. For more details check out this wiki entry: https://github.com/anyos/libNEOS/wiki/C-%E2%88%95-CPP-Compatibility-Guide
+
 # Header Files
 
 Every .c file should have a corresponding header file. The only exceptions would be some example or test code with just a main function.
